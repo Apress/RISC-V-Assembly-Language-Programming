@@ -102,7 +102,7 @@ label1:	auipc	x3, %pcrel_hi(x3init)
   		addi  x3, x3, %pcrel_lo(label1)
 # … more code
 # Now load the address of msg, perhaps in a loop body
-		addi	x5, x3, 14 # msg2-x3init
+		addi	x5, x3, 15 # msg2-x3init
 # x5 now contains the address of msg2, obtained in one instruction.
 	li	a0, 1		# stdout
 	mv	a1, x5		# address of string
